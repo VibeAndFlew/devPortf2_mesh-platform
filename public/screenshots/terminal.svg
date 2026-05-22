@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#050a05"/>
+  <!-- CRT scan line effect -->
+  <rect width="1280" height="720" fill="url(#scanlines)" opacity="0.03"/>
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- Terminal border -->
+  <rect x="20" y="20" width="1240" height="680" rx="8" fill="#0a120a" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Terminal title bar -->
+  <rect x="20" y="20" width="1240" height="36" rx="8" fill="#0a120a"/>
+  <rect x="20" y="38" width="1240" height="18" fill="#0a120a"/>
+  <rect x="20" y="20" width="1240" height="36" rx="8" fill="#0a120a" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Traffic lights -->
+  <circle cx="48" cy="38" r="6" fill="#ef4444"/>
+  <circle cx="68" cy="38" r="6" fill="#eab308"/>
+  <circle cx="88" cy="38" r="6" fill="#22c55e"/>
+  <text x="640" y="43" font-family="monospace" font-size="12" fill="#4a7c4a" text-anchor="middle">mesh@sovereign-grid:~ — MESH TERMINAL v1.0</text>
+  <!-- Terminal content -->
+  <text x="48" y="90" font-family="monospace" font-size="13" fill="#4a7c4a">MESH Sovereign Communication Grid — Terminal Interface</text>
+  <text x="48" y="110" font-family="monospace" font-size="13" fill="#4a7c4a">Copyright (c) 2024-2026 MESH Platform Contributors</text>
+  <text x="48" y="130" font-family="monospace" font-size="13" fill="#4a7c4a">Type 'help' for available commands.</text>
+  <!-- Boot sequence -->
+  <text x="48" y="165" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="165" font-family="monospace" font-size="13" fill="#22c55e">  OK  </text>
+  <text x="96" y="165" font-family="monospace" font-size="13" fill="#4a7c4a">] Initializing cryptographic engine...</text>
+  <text x="48" y="185" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="185" font-family="monospace" font-size="13" fill="#22c55e">  OK  </text>
+  <text x="96" y="185" font-family="monospace" font-size="13" fill="#4a7c4a">] Loading E2EE keys (AES-256-GCM + X25519)...</text>
+  <text x="48" y="205" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="205" font-family="monospace" font-size="13" fill="#22c55e">  OK  </text>
+  <text x="96" y="205" font-family="monospace" font-size="13" fill="#4a7c4a">] Establishing WebSocket relay connection...</text>
+  <text x="48" y="225" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="225" font-family="monospace" font-size="13" fill="#22c55e">  OK  </text>
+  <text x="96" y="225" font-family="monospace" font-size="13" fill="#4a7c4a">] Connecting to federation mesh (3 peers)...</text>
+  <text x="48" y="245" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="245" font-family="monospace" font-size="13" fill="#eab308">WARN  </text>
+  <text x="96" y="245" font-family="monospace" font-size="13" fill="#4a7c4a">] Certificate for node-03 expires in 7 days</text>
+  <text x="48" y="265" font-family="monospace" font-size="13" fill="#4a7c4a">[</text>
+  <text x="56" y="265" font-family="monospace" font-size="13" fill="#22c55e">  OK  </text>
+  <text x="96" y="265" font-family="monospace" font-size="13" fill="#4a7c4a">] Syncing audit log (12,847 entries)...</text>
+  <!-- Divider -->
+  <text x="48" y="300" font-family="monospace" font-size="13" fill="#22c55e">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  <!-- Status panel -->
+  <text x="48" y="330" font-family="monospace" font-size="13" fill="#22c55e"> SYSTEM STATUS</text>
+  <text x="48" y="355" font-family="monospace" font-size="12" fill="#4a7c4a">  Node ID:        </text>
+  <text x="180" y="355" font-family="monospace" font-size="12" fill="#e8f5e9">mesh-01.dc1.meshgrid.io</text>
+  <text x="48" y="375" font-family="monospace" font-size="12" fill="#4a7c4a">  Uptime:         </text>
+  <text x="180" y="375" font-family="monospace" font-size="12" fill="#e8f5e9">14d 7h 32m 18s</text>
+  <text x="48" y="395" font-family="monospace" font-size="12" fill="#4a7c4a">  Users Online:   </text>
+  <text x="180" y="395" font-family="monospace" font-size="12" fill="#e8f5e9">1,024</text>
+  <text x="48" y="415" font-family="monospace" font-size="12" fill="#4a7c4a">  Messages (24h): </text>
+  <text x="180" y="415" font-family="monospace" font-size="12" fill="#e8f5e9">87,234</text>
+  <text x="48" y="435" font-family="monospace" font-size="12" fill="#4a7c4a">  Federation:    </text>
+  <text x="180" y="435" font-family="monospace" font-size="12" fill="#22c55e">ACTIVE — 12 peers</text>
+  <text x="48" y="455" font-family="monospace" font-size="12" fill="#4a7c4a">  Encryption:    </text>
+  <text x="180" y="455" font-family="monospace" font-size="12" fill="#22c55e">AES-256-GCM + X25519</text>
+  <text x="48" y="475" font-family="monospace" font-size="12" fill="#4a7c4a">  Audit:         </text>
+  <text x="180" y="475" font-family="monospace" font-size="12" fill="#22c55e">COMPLIANT — 99.98% pass rate</text>
+
+  <!-- Right column - log stream -->
+  <rect x="520" y="315" width="720" height="180" rx="4" fill="#050a05" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="536" y="338" font-family="monospace" font-size="11" fill="#22c55e">LIVE LOG STREAM</text>
+  <text x="536" y="360" font-family="monospace" font-size="11" fill="#4a7c4a">14:32:17  </text>
+  <text x="620" y="360" font-family="monospace" font-size="11" fill="#e8f5e9">Message relayed: node-07 → node-12 [encrypted]</text>
+  <text x="536" y="380" font-family="monospace" font-size="11" fill="#4a7c4a">14:28:03  </text>
+  <text x="620" y="380" font-family="monospace" font-size="11" fill="#eab308">WARNING: Certificate node-03 expires in 7 days</text>
+  <text x="536" y="400" font-family="monospace" font-size="11" fill="#4a7c4a">14:22:41  </text>
+  <text x="620" y="400" font-family="monospace" font-size="11" fill="#e8f5e9">Key rotation completed: Security Division</text>
+  <text x="536" y="420" font-family="monospace" font-size="11" fill="#4a7c4a">14:15:22  </text>
+  <text x="620" y="420" font-family="monospace" font-size="11" fill="#e8f5e9">Audit export: admin@meshgrid.io — Q2 2026</text>
+  <text x="536" y="440" font-family="monospace" font-size="11" fill="#4a7c4a">14:08:59  </text>
+  <text x="620" y="440" font-family="monospace" font-size="11" fill="#22c55e">Node connected: node-12.corp.org [federated]</text>
+  <text x="536" y="460" font-family="monospace" font-size="11" fill="#4a7c4a">13:55:12  </text>
+  <text x="620" y="460" font-family="monospace" font-size="11" fill="#ef4444">ALERT: Rate limit exceeded — jdoe (95 req/min)</text>
+  <text x="536" y="480" font-family="monospace" font-size="11" fill="#4a7c4a">13:42:30  </text>
+  <text x="620" y="480" font-family="monospace" font-size="11" fill="#22c55e">Health check: All services operational</text>
+
+  <!-- Command line -->
+  <text x="48" y="520" font-family="monospace" font-size="13" fill="#22c55e">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  <!-- Blinking cursor -->
+  <text x="48" y="550" font-family="monospace" font-size="13" fill="#22c55e">mesh@sovereign-grid:~$</text>
+  <rect x="294" y="538" width="8" height="15" fill="#22c55e"/>
+  <!-- Help output -->
+  <text x="48" y="580" font-family="monospace" font-size="13" fill="#4a7c4a">Available commands:</text>
+  <text x="48" y="605" font-family="monospace" font-size="12" fill="#22c55e">  status        </text>
+  <text x="310" y="605" font-family="monospace" font-size="12" fill="#4a7c4a">Show system status and health</text>
+  <text x="48" y="625" font-family="monospace" font-size="12" fill="#22c55e">  nodes         </text>
+  <text x="310" y="625" font-family="monospace" font-size="12" fill="#4a7c4a">List federation mesh peers</text>
+  <text x="48" y="645" font-family="monospace" font-size="12" fill="#22c55e">  keys          </text>
+  <text x="310" y="645" font-family="monospace" font-size="12" fill="#4a7c4a">Manage encryption keys</text>
+  <text x="48" y="665" font-family="monospace" font-size="12" fill="#22c55e">  audit         </text>
+  <text x="310" y="665" font-family="monospace" font-size="12" fill="#4a7c4a">View audit log entries</text>
+  <text x="48" y="685" font-family="monospace" font-size="12" fill="#22c55e">  help          </text>
+  <text x="310" y="685" font-family="monospace" font-size="12" fill="#4a7c4a">Show this help message</text>
+</svg>

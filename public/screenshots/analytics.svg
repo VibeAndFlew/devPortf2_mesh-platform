@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#050a05"/>
+  <rect x="0" y="0" width="1280" height="40" fill="#0a120a"/>
+  <rect x="0" y="38" width="1280" height="2" fill="#22c55e" opacity="0.3"/>
+  <text x="24" y="26" font-family="monospace" font-size="13" fill="#22c55e" font-weight="bold">MESH GRID  v1.0</text>
+  <text x="640" y="26" font-family="monospace" font-size="13" fill="#4a7c4a" text-anchor="middle">ANALYTICS  —  SECURITY INTELLIGENCE</text>
+  <text x="1230" y="26" font-family="monospace" font-size="12" fill="#22c55e" text-anchor="end">NODE: ONLINE</text>
+
+  <!-- Title -->
+  <text x="640" y="80" font-family="monospace" font-size="18" fill="#e8f5e9" text-anchor="middle" font-weight="bold">SECURITY ANALYTICS DASHBOARD</text>
+  <text x="640" y="100" font-family="monospace" font-size="11" fill="#4a7c4a" text-anchor="middle">Real-time threat intelligence · Anomaly detection · Traffic analysis</text>
+
+  <!-- Main chart - Encryption throughput -->
+  <rect x="40" y="120" width="740" height="300" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="60" y="148" font-family="monospace" font-size="13" fill="#e8f5e9">ENCRYPTION THROUGHPUT</text>
+  <text x="60" y="165" font-family="monospace" font-size="10" fill="#4a7c4a">Messages processed per second over the last 7 days</text>
+  <!-- Grid lines -->
+  <line x1="80" y1="380" x2="760" y2="380" stroke="#1a2a1a" stroke-width="1"/>
+  <line x1="80" y1="340" x2="760" y2="340" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="300" x2="760" y2="300" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="260" x2="760" y2="260" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="220" x2="760" y2="220" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="180" x2="760" y2="180" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <!-- Area chart - encrypted traffic -->
+  <polygon points="80,360 140,340 200,350 260,290 320,310 380,240 440,260 500,200 560,220 620,250 680,230 740,260 740,380 80,380" fill="#22c55e" fill-opacity="0.06"/>
+  <polyline points="80,360 140,340 200,350 260,290 320,310 380,240 440,260 500,200 560,220 620,250 680,230 740,260" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <!-- Second line - unencrypted (alerts) -->
+  <polyline points="80,370 140,365 200,368 260,360 320,355 380,358 440,350 500,348 560,352 620,345 680,340 740,342" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <!-- Legend -->
+  <rect x="60" y="395" width="12" height="3" fill="#22c55e"/>
+  <text x="76" y="400" font-family="monospace" font-size="9" fill="#4a7c4a">Encrypted</text>
+  <rect x="140" y="395" width="12" height="3" fill="#ef4444"/>
+  <text x="156" y="400" font-family="monospace" font-size="9" fill="#4a7c4a">Unencrypted (alerts)</text>
+  <!-- X labels -->
+  <text x="80" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Mon</text>
+  <text x="200" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Tue</text>
+  <text x="320" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Wed</text>
+  <text x="440" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Thu</text>
+  <text x="560" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Fri</text>
+  <text x="680" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Sat</text>
+  <text x="740" y="398" font-family="monospace" font-size="9" fill="#4a7c4a">Sun</text>
+  <!-- Y labels -->
+  <text x="73" y="364" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">0</text>
+  <text x="73" y="324" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">500</text>
+  <text x="73" y="284" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">1K</text>
+  <text x="73" y="244" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">1.5K</text>
+  <text x="73" y="204" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">2K</text>
+
+  <!-- Right side metrics -->
+  <rect x="800" y="120" width="440" height="90" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="820" y="148" font-family="monospace" font-size="11" fill="#4a7c4a">TOTAL MESSAGES TODAY</text>
+  <text x="820" y="185" font-family="monospace" font-size="32" fill="#e8f5e9" font-weight="bold">87,234</text>
+  <text x="820" y="200" font-family="monospace" font-size="10" fill="#22c55e">▲ 12.4% vs yesterday</text>
+
+  <rect x="800" y="226" width="440" height="90" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="820" y="254" font-family="monospace" font-size="11" fill="#4a7c4a">ENCRYPTION SUCCESS RATE</text>
+  <text x="820" y="291" font-family="monospace" font-size="32" fill="#e8f5e9" font-weight="bold">99.98%</text>
+  <text x="820" y="306" font-family="monospace" font-size="10" fill="#22c55e">▲ 0.02% improvement</text>
+
+  <rect x="800" y="332" width="440" height="90" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="820" y="360" font-family="monospace" font-size="11" fill="#4a7c4a">ACTIVE SESSIONS</text>
+  <text x="820" y="397" font-family="monospace" font-size="32" fill="#e8f5e9" font-weight="bold">1,247</text>
+  <text x="820" y="412" font-family="monospace" font-size="10" fill="#22c55e">Peak: 1,892 at 14:30 UTC</text>
+
+  <!-- Bottom row -->
+  <rect x="40" y="440" width="370" height="250" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="60" y="468" font-family="monospace" font-size="13" fill="#e8f5e9">THREAT CATEGORIES</text>
+  <!-- Threat bar chart -->
+  <text x="72" y="498" font-family="monospace" font-size="10" fill="#4a7c4a">Failed Decryption  </text>
+  <rect x="200" y="489" width="140" height="14" rx="2" fill="#ef4444" fill-opacity="0.8"/>
+  <text x="345" y="500" font-family="monospace" font-size="10" fill="#ef4444">142</text>
+
+  <text x="72" y="530" font-family="monospace" font-size="10" fill="#4a7c4a">Key Rotation Errors  </text>
+  <rect x="200" y="521" width="80" height="14" rx="2" fill="#eab308" fill-opacity="0.8"/>
+  <text x="345" y="532" font-family="monospace" font-size="10" fill="#eab308">83</text>
+
+  <text x="72" y="562" font-family="monospace" font-size="10" fill="#4a7c4a">Auth Failures       </text>
+  <rect x="200" y="553" width="55" height="14" rx="2" fill="#eab308" fill-opacity="0.6"/>
+  <text x="345" y="564" font-family="monospace" font-size="10" fill="#eab308">56</text>
+
+  <text x="72" y="594" font-family="monospace" font-size="10" fill="#4a7c4a">Rate Limit Hits     </text>
+  <rect x="200" y="585" width="190" height="14" rx="2" fill="#3b82f6" fill-opacity="0.8"/>
+  <text x="345" y="596" font-family="monospace" font-size="10" fill="#3b82f6">198</text>
+
+  <text x="72" y="626" font-family="monospace" font-size="10" fill="#4a7c4a">Federation Timeouts </text>
+  <rect x="200" y="617" width="40" height="14" rx="2" fill="#22c55e" fill-opacity="0.6"/>
+  <text x="345" y="628" font-family="monospace" font-size="10" fill="#22c55e">42</text>
+
+  <!-- Right bottom - realtime events -->
+  <rect x="430" y="440" width="810" height="250" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="450" y="468" font-family="monospace" font-size="13" fill="#e8f5e9">REAL-TIME EVENT STREAM</text>
+  <!-- Event items -->
+  <rect x="450" y="482" width="774" height="24" rx="3" fill="none"/>
+  <text x="458" y="498" font-family="monospace" font-size="10" fill="#4a7c4a">14:32:17</text>
+  <text x="540" y="498" font-family="monospace" font-size="10" fill="#ef4444">[CRITICAL]</text>
+  <text x="604" y="498" font-family="monospace" font-size="10" fill="#e8f5e9">Failed decryption from unknown node 10.0.1.45</text>
+
+  <rect x="450" y="510" width="774" height="24" rx="3" fill="#0f1a0f"/>
+  <text x="458" y="526" font-family="monospace" font-size="10" fill="#4a7c4a">14:28:03</text>
+  <text x="540" y="526" font-family="monospace" font-size="10" fill="#eab308">[WARNING]</text>
+  <text x="604" y="526" font-family="monospace" font-size="10" fill="#e8f5e9">Certificate for federation node-03 expiring in 72h</text>
+
+  <rect x="450" y="538" width="774" height="24" rx="3" fill="none"/>
+  <text x="458" y="554" font-family="monospace" font-size="10" fill="#4a7c4a">14:22:41</text>
+  <text x="540" y="554" font-family="monospace" font-size="10" fill="#22c55e">[INFO]    </text>
+  <text x="604" y="554" font-family="monospace" font-size="10" fill="#e8f5e9">Key rotation completed for organization "Security Division"</text>
+
+  <rect x="450" y="566" width="774" height="24" rx="3" fill="#0f1a0f"/>
+  <text x="458" y="582" font-family="monospace" font-size="10" fill="#4a7c4a">14:15:22</text>
+  <text x="540" y="582" font-family="monospace" font-size="10" fill="#3b82f6">[AUDIT]  </text>
+  <text x="604" y="582" font-family="monospace" font-size="10" fill="#e8f5e9">User admin@meshgrid.io exported audit log (Q2 2026)</text>
+
+  <rect x="450" y="594" width="774" height="24" rx="3" fill="none"/>
+  <text x="458" y="610" font-family="monospace" font-size="10" fill="#4a7c4a">14:08:59</text>
+  <text x="540" y="610" font-family="monospace" font-size="10" fill="#22c55e">[INFO]    </text>
+  <text x="604" y="610" font-family="monospace" font-size="10" fill="#e8f5e9">New federation peer connected: node-12.corp.org</text>
+
+  <rect x="450" y="622" width="774" height="24" rx="3" fill="#0f1a0f"/>
+  <text x="458" y="638" font-family="monospace" font-size="10" fill="#4a7c4a">13:55:12</text>
+  <text x="540" y="638" font-family="monospace" font-size="10" fill="#ef4444">[CRITICAL]</text>
+  <text x="604" y="638" font-family="monospace" font-size="10" fill="#e8f5e9">Rate limit exceeded for user "jdoe" (95 req/min)</text>
+
+  <rect x="450" y="650" width="774" height="24" rx="3" fill="none"/>
+  <text x="458" y="666" font-family="monospace" font-size="10" fill="#4a7c4a">13:42:30</text>
+  <text x="540" y="666" font-family="monospace" font-size="10" fill="#22c55e">[INFO]    </text>
+  <text x="604" y="666" font-family="monospace" font-size="10" fill="#e8f5e9">System health check passed — all services operational</text>
+
+  <!-- Bottom status bar -->
+  <rect x="0" y="690" width="1280" height="30" fill="#0a120a"/>
+  <line x1="0" y1="690" x2="1280" y2="690" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="24" y="708" font-family="monospace" font-size="10" fill="#4a7c4a">MESH v1.0.0 · Analytics refresh: 30s · Last event: 14:32:17 UTC</text>
+  <text x="640" y="708" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="middle">Green: operational · Yellow: warning · Red: critical</text>
+  <text x="1256" y="708" font-family="monospace" font-size="10" fill="#22c55e" text-anchor="end">⚡ SECURE</text>
+</svg>

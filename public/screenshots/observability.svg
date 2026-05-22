@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#050a05"/>
+  <rect x="0" y="0" width="1280" height="40" fill="#0a120a"/>
+  <rect x="0" y="38" width="1280" height="2" fill="#22c55e" opacity="0.3"/>
+  <text x="24" y="26" font-family="monospace" font-size="13" fill="#22c55e" font-weight="bold">MESH GRID  v1.0</text>
+  <text x="640" y="26" font-family="monospace" font-size="13" fill="#4a7c4a" text-anchor="middle">OBSERVABILITY  —  METRICS · TRACES · LOGS</text>
+  <text x="1230" y="26" font-family="monospace" font-size="12" fill="#22c55e" text-anchor="end">NODE: ONLINE</text>
+
+  <!-- Title -->
+  <text x="640" y="80" font-family="monospace" font-size="18" fill="#e8f5e9" text-anchor="middle" font-weight="bold">OBSERVABILITY DASHBOARD</text>
+  <text x="640" y="100" font-family="monospace" font-size="11" fill="#4a7c4a" text-anchor="middle">OpenTelemetry · Prometheus · Grafana · Sentry</text>
+
+  <!-- Row 1: Metrics panels -->
+  <rect x="40" y="120" width="280" height="160" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="60" y="148" font-family="monospace" font-size="12" fill="#e8f5e9">API LATENCY (p95)</text>
+  <text x="60" y="190" font-family="monospace" font-size="36" fill="#22c55e" font-weight="bold">42ms</text>
+  <text x="60" y="210" font-family="monospace" font-size="11" fill="#4a7c4a">p50: 18ms · p99: 124ms</text>
+  <!-- Sparkline -->
+  <polyline points="60,260 100,250 140,258 180,242 220,248 260,240 300,245" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+
+  <rect x="340" y="120" width="280" height="160" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="360" y="148" font-family="monospace" font-size="12" fill="#e8f5e9">WEBSOCKET CONNECTIONS</text>
+  <text x="360" y="190" font-family="monospace" font-size="36" fill="#e8f5e9" font-weight="bold">1,247</text>
+  <text x="360" y="210" font-family="monospace" font-size="11" fill="#4a7c4a">Peak: 1,892 · Limit: 5,000</text>
+  <rect x="360" y="233" width="240" height="8" rx="4" fill="#0f1a0f"/>
+  <rect x="360" y="233" width="60" height="8" rx="4" fill="#22c55e"/>
+
+  <rect x="640" y="120" width="280" height="160" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="660" y="148" font-family="monospace" font-size="12" fill="#e8f5e9">MESSAGE THROUGHPUT</text>
+  <text x="660" y="190" font-family="monospace" font-size="36" fill="#e8f5e9" font-weight="bold">1,892/s</text>
+  <text x="660" y="210" font-family="monospace" font-size="11" fill="#4a7c4a">7d avg: 1,450/s</text>
+  <polyline points="660,260 720,245 780,252 840,238 900,248 960,240" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+
+  <rect x="940" y="120" width="300" height="160" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="960" y="148" font-family="monospace" font-size="12" fill="#e8f5e9">ERROR RATE</text>
+  <text x="960" y="190" font-family="monospace" font-size="36" fill="#22c55e" font-weight="bold">0.02%</text>
+  <text x="960" y="210" font-family="monospace" font-size="11" fill="#4a7c4a">24h total: 47 errors</text>
+  <polyline points="960,260 1020,258 1080,262 1100,250 1160,255 1220,252" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+
+  <!-- Row 2: Distributed tracing -->
+  <rect x="40" y="300" width="1200" height="180" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="60" y="328" font-family="monospace" font-size="13" fill="#e8f5e9">DISTRIBUTED TRACES — Recent Spans</text>
+  <!-- Trace waterfall -->
+  <rect x="60" y="345" width="1164" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="356" r="3" fill="#22c55e"/>
+  <text x="84" y="360" font-family="monospace" font-size="10" fill="#4a7c4a">POST /api/messages</text>
+  <rect x="260" y="349" width="120" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="380" y="349" width="60" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="440" y="349" width="80" height="14" rx="2" fill="#eab308" fill-opacity="0.3"/>
+  <rect x="520" y="349" width="40" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="560" y="349" width="100" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <text x="1140" y="360" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">245ms — 200 OK</text>
+
+  <rect x="60" y="372" width="1164" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="383" r="3" fill="#22c55e"/>
+  <text x="84" y="387" font-family="monospace" font-size="10" fill="#4a7c4a">GET /api/channels</text>
+  <rect x="260" y="376" width="80" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="340" y="376" width="50" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="390" y="376" width="60" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <text x="1140" y="387" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">89ms — 200 OK</text>
+
+  <rect x="60" y="399" width="1164" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="410" r="3" fill="#22c55e"/>
+  <text x="84" y="414" font-family="monospace" font-size="10" fill="#4a7c4a">POST /api/keys/rotate</text>
+  <rect x="300" y="403" width="180" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="480" y="403" width="100" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="580" y="403" width="200" height="14" rx="2" fill="#eab308" fill-opacity="0.3"/>
+  <rect x="780" y="403" width="60" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <text x="1140" y="414" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">1.2s — 200 OK</text>
+
+  <rect x="60" y="426" width="1164" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="437" r="3" fill="#ef4444"/>
+  <text x="84" y="441" font-family="monospace" font-size="10" fill="#4a7c4a">POST /api/messages</text>
+  <rect x="260" y="430" width="120" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="380" y="430" width="60" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="440" y="430" width="40" height="14" rx="2" fill="#ef4444" fill-opacity="0.5"/>
+  <rect x="480" y="430" width="80" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <text x="1140" y="441" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">302ms — 500 ERROR</text>
+
+  <rect x="60" y="453" width="1164" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="464" r="3" fill="#22c55e"/>
+  <text x="84" y="468" font-family="monospace" font-size="10" fill="#4a7c4a">GET /api/federation/peers</text>
+  <rect x="335" y="457" width="90" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <rect x="425" y="457" width="120" height="14" rx="2" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="545" y="457" width="70" height="14" rx="2" fill="#22c55e" fill-opacity="0.3"/>
+  <text x="1140" y="468" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">156ms — 200 OK</text>
+
+  <!-- Chart legend -->
+  <rect x="60" y="468" width="12" height="3" fill="#22c55e"/>
+  <text x="76" y="473" font-family="monospace" font-size="9" fill="#4a7c4a">Server</text>
+  <rect x="140" y="468" width="12" height="3" fill="#3b82f6"/>
+  <text x="156" y="473" font-family="monospace" font-size="9" fill="#4a7c4a">Database</text>
+  <rect x="220" y="468" width="12" height="3" fill="#eab308"/>
+  <text x="236" y="473" font-family="monospace" font-size="9" fill="#4a7c4a">External</text>
+  <rect x="300" y="468" width="12" height="3" fill="#ef4444"/>
+  <text x="316" y="473" font-family="monospace" font-size="9" fill="#4a7c4a">Error</text>
+
+  <!-- Row 3: Service health + Logs -->
+  <rect x="40" y="500" width="500" height="190" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="60" y="528" font-family="monospace" font-size="13" fill="#e8f5e9">SERVICE HEALTH</text>
+  <!-- Service items -->
+  <rect x="60" y="542" width="464" height="22" rx="3" fill="none"/>
+  <circle cx="72" cy="553" r="4" fill="#22c55e"/>
+  <text x="88" y="557" font-family="monospace" font-size="11" fill="#e8f5e9">API Server</text>
+  <text x="460" y="555" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.9%</text>
+
+  <rect x="60" y="568" width="464" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="579" r="4" fill="#22c55e"/>
+  <text x="88" y="583" font-family="monospace" font-size="11" fill="#e8f5e9">WebSocket Relay</text>
+  <text x="460" y="581" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.8%</text>
+
+  <rect x="60" y="594" width="464" height="22" rx="3" fill="none"/>
+  <circle cx="72" cy="605" r="4" fill="#22c55e"/>
+  <text x="88" y="609" font-family="monospace" font-size="11" fill="#e8f5e9">PostgreSQL</text>
+  <text x="460" y="607" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.9%</text>
+
+  <rect x="60" y="620" width="464" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="631" r="4" fill="#22c55e"/>
+  <text x="88" y="635" font-family="monospace" font-size="11" fill="#e8f5e9">Redis</text>
+  <text x="460" y="633" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.9%</text>
+
+  <rect x="60" y="646" width="464" height="22" rx="3" fill="none"/>
+  <circle cx="72" cy="657" r="4" fill="#22c55e"/>
+  <text x="88" y="661" font-family="monospace" font-size="11" fill="#e8f5e9">Federation Bridge</text>
+  <text x="460" y="659" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.7%</text>
+
+  <rect x="60" y="672" width="464" height="22" rx="3" fill="#0f1a0f"/>
+  <circle cx="72" cy="683" r="4" fill="#22c55e"/>
+  <text x="88" y="687" font-family="monospace" font-size="11" fill="#e8f5e9">Background Workers</text>
+  <text x="460" y="685" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="end">99.8%</text>
+
+  <!-- Logs panel -->
+  <rect x="560" y="500" width="680" height="190" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="580" y="528" font-family="monospace" font-size="13" fill="#e8f5e9">STRUCTURED LOGS</text>
+  <rect x="580" y="542" width="644" height="20" rx="2" fill="none"/>
+  <text x="588" y="556" font-family="monospace" font-size="10" fill="#4a7c4a">14:32:17.428  INFO   mesh.api.message Relay msg_7f2a... OK 245ms</text>
+  <rect x="580" y="564" width="644" height="20" rx="2" fill="#0f1a0f"/>
+  <text x="588" y="578" font-family="monospace" font-size="10" fill="#22c55e">14:28:03.112  INFO   mesh.crypto.keyrotate Rotation org=sec_div  OK</text>
+  <rect x="580" y="586" width="644" height="20" rx="2" fill="none"/>
+  <text x="588" y="600" font-family="monospace" font-size="10" fill="#eab308">14:22:41.009  WARN   mesh.federation.cert Cert node-03 exp=7d</text>
+  <rect x="580" y="608" width="644" height="20" rx="2" fill="#0f1a0f"/>
+  <text x="588" y="622" font-family="monospace" font-size="10" fill="#ef4444">14:15:22.833  ERROR  mesh.api.message Decrypt fail from 10.0.1.45</text>
+  <rect x="580" y="630" width="644" height="20" rx="2" fill="none"/>
+  <text x="588" y="644" font-family="monospace" font-size="10" fill="#22c55e">14:08:59.341  INFO   mesh.federation.peer Join node-12.corp.org</text>
+  <rect x="580" y="652" width="644" height="20" rx="2" fill="#0f1a0f"/>
+  <text x="588" y="666" font-family="monospace" font-size="10" fill="#3b82f6">13:55:12.004  AUDIT  mesh.audit.export admin@ user=export_q2_2026</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="690" width="1280" height="30" fill="#0a120a"/>
+  <line x1="0" y1="690" x2="1280" y2="690" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="24" y="708" font-family="monospace" font-size="10" fill="#4a7c4a">MESH v1.0.0 · Observability refresh: 15s · Services: 12/12 healthy</text>
+  <text x="1256" y="708" font-family="monospace" font-size="10" fill="#22c55e" text-anchor="end">⚡ SECURE</text>
+</svg>

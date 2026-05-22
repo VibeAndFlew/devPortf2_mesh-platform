@@ -1,17 +1,81 @@
 {
-  "name": "mesh-platform",
-  "version": "0.1.0",
+  "name": "mesh-communication",
+  "version": "1.0.0",
   "private": true,
+  "description": "Sovereign communication infrastructure — end-to-end encrypted messaging, federated channels, secure file sharing, organizational governance, security audit trails.",
+  "license": "MIT",
+  "author": {
+    "name": "MESH Platform",
+    "url": "https://meshgrid.io"
+  },
+  "homepage": "https://meshgrid.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meshgrid/mesh-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meshgrid/mesh-platform/issues"
+  },
+  "keywords": [
+    "encrypted-messaging",
+    "federated-communication",
+    "e2ee",
+    "secure-file-sharing",
+    "mesh-network",
+    "sovereign-communication",
+    "nextjs",
+    "react"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 4007",
+    "dev:turbo": "next dev --turbo -p 4007",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start -p 4007",
+    "start:prod": "NODE_ENV=production next start -p 4007",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf .next out node_modules/.cache",
+    "preview": "next build && next start -p 4007",
+    "analyze": "ANALYZE=true next build",
+    "format": "prettier --write \"src/**/*.{ts,tsx,json,css,md}\"",
+    "docker:build": "docker build -t mesh-platform:latest .",
+    "docker:run": "docker run -p 4007:4007 mesh-platform:latest",
+    "docker:compose": "docker compose up -d",
+    "prepare": "node -e \"try { require('husky').install() } catch (e) {}\"",
+    "validate": "npm run lint && npm run typecheck && npm run build"
   },
   "dependencies": {
     "next": "16.2.6",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "framer-motion": "^12",
+    "lucide-react": "^0.400",
+    "class-variance-authority": "^0.7",
+    "clsx": "^2.1",
+    "tailwind-merge": "^3",
+    "tailwindcss-animate": "^1",
+    "zod": "^3",
+    "@radix-ui/react-slot": "^1",
+    "@radix-ui/react-dialog": "^1",
+    "@radix-ui/react-dropdown-menu": "^1",
+    "@radix-ui/react-select": "^1",
+    "@radix-ui/react-tabs": "^1",
+    "@radix-ui/react-avatar": "^1",
+    "@radix-ui/react-toast": "^1",
+    "@radix-ui/react-label": "^1",
+    "@radix-ui/react-separator": "^1",
+    "@radix-ui/react-popover": "^1",
+    "@radix-ui/react-tooltip": "^1",
+    "@radix-ui/react-scroll-area": "^1",
+    "@radix-ui/react-switch": "^1",
+    "@radix-ui/react-checkbox": "^1",
+    "@radix-ui/react-progress": "^1",
+    "@radix-ui/react-alert-dialog": "^1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -21,6 +85,10 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "prettier": "^3",
+    "prettier-plugin-tailwindcss": "^0.6",
+    "rimraf": "^6",
+    "@next/bundle-analyzer": "^16"
   }
 }

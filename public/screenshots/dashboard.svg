@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#050a05"/>
+  <!-- Terminal header bar -->
+  <rect x="0" y="0" width="1280" height="40" fill="#0a120a"/>
+  <rect x="0" y="38" width="1280" height="2" fill="#22c55e" opacity="0.3"/>
+  <text x="24" y="26" font-family="monospace" font-size="13" fill="#22c55e" font-weight="bold">MESH GRID  v1.0</text>
+  <text x="640" y="26" font-family="monospace" font-size="13" fill="#4a7c4a" text-anchor="middle">DASHBOARD  —  COMMAND CENTER</text>
+  <text x="1230" y="26" font-family="monospace" font-size="12" fill="#22c55e" text-anchor="end">NODE: ONLINE</text>
+  <!-- Sidebar -->
+  <rect x="0" y="40" width="220" height="680" fill="#0a120a"/>
+  <line x1="220" y1="40" x2="220" y2="720" stroke="#1a2a1a" stroke-width="1"/>
+  <!-- Sidebar items -->
+  <rect x="12" y="60" width="196" height="32" rx="4" fill="#22c55e" fill-opacity="0.1"/>
+  <text x="20" y="80" font-family="monospace" font-size="12" fill="#22c55e">▶ DASHBOARD</text>
+  <rect x="12" y="100" width="196" height="32" rx="4" fill="none"/>
+  <text x="20" y="120" font-family="monospace" font-size="12" fill="#4a7c4a">  CHANNELS</text>
+  <rect x="12" y="140" width="196" height="32" rx="4" fill="none"/>
+  <text x="20" y="160" font-family="monospace" font-size="12" fill="#4a7c4a">  MESSAGES</text>
+  <rect x="12" y="180" width="196" height="32" rx="4" fill="none"/>
+  <text x="20" y="200" font-family="monospace" font-size="12" fill="#4a7c4a">  FEDERATION</text>
+  <rect x="12" y="220" width="196" height="32" rx="4" fill="none"/>
+  <text x="20" y="240" font-family="monospace" font-size="12" fill="#4a7c4a">  SECURITY</text>
+  <!-- Status bar at bottom of sidebar -->
+  <rect x="0" y="680" width="220" height="40" fill="#0a120a"/>
+  <line x1="0" y1="680" x2="220" y2="680" stroke="#1a2a1a" stroke-width="1"/>
+  <circle cx="24" cy="700" r="4" fill="#22c55e"/>
+  <text x="36" y="704" font-family="monospace" font-size="11" fill="#22c55e">SECURE CONNECTION</text>
+  <!-- Main content area -->
+  <!-- Status cards row -->
+  <rect x="244" y="60" width="230" height="100" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="260" y="85" font-family="monospace" font-size="11" fill="#4a7c4a">ACTIVE USERS</text>
+  <text x="260" y="115" font-family="monospace" font-size="28" fill="#e8f5e9" font-weight="bold">1,024</text>
+  <text x="260" y="140" font-family="monospace" font-size="11" fill="#22c55e">▲ +12% this week</text>
+
+  <rect x="494" y="60" width="230" height="100" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="510" y="85" font-family="monospace" font-size="11" fill="#4a7c4a">MESSAGES (24H)</text>
+  <text x="510" y="115" font-family="monospace" font-size="28" fill="#e8f5e9" font-weight="bold">47,892</text>
+  <text x="510" y="140" font-family="monospace" font-size="11" fill="#22c55e">▲ +8% from yesterday</text>
+
+  <rect x="744" y="60" width="230" height="100" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="760" y="85" font-family="monospace" font-size="11" fill="#4a7c4a">FEDERATED NODES</text>
+  <text x="760" y="115" font-family="monospace" font-size="28" fill="#e8f5e9" font-weight="bold">12</text>
+  <text x="760" y="140" font-family="monospace" font-size="11" fill="#22c55e">▲ 3 nodes added</text>
+
+  <rect x="994" y="60" width="250" height="100" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="1010" y="85" font-family="monospace" font-size="11" fill="#4a7c4a">UPTIME</text>
+  <text x="1010" y="115" font-family="monospace" font-size="28" fill="#e8f5e9" font-weight="bold">99.97%</text>
+  <text x="1010" y="140" font-family="monospace" font-size="11" fill="#22c55e">▼ -0.02% this month</text>
+
+  <!-- Chart area -->
+  <rect x="244" y="180" width="500" height="220" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="260" y="205" font-family="monospace" font-size="12" fill="#e8f5e9">MESSAGE THROUGHPUT</text>
+  <text x="260" y="220" font-family="monospace" font-size="10" fill="#4a7c4a">Messages per minute (last 24h)</text>
+  <!-- Grid lines -->
+  <line x1="280" y1="370" x2="720" y2="370" stroke="#1a2a1a" stroke-width="1"/>
+  <line x1="280" y1="330" x2="720" y2="330" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="280" y1="290" x2="720" y2="290" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="280" y1="250" x2="720" y2="250" stroke="#1a2a1a" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <!-- Data line -->
+  <polyline points="280,360 320,340 360,350 400,310 440,330 480,280 520,300 560,260 600,270 640,290 680,310 720,295" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <!-- Area fill -->
+  <polygon points="280,360 320,340 360,350 400,310 440,330 480,280 520,300 560,260 600,270 640,290 680,310 720,295 720,370 280,370" fill="#22c55e" fill-opacity="0.05"/>
+  <!-- X axis labels -->
+  <text x="280" y="388" font-family="monospace" font-size="9" fill="#4a7c4a">00:00</text>
+  <text x="400" y="388" font-family="monospace" font-size="9" fill="#4a7c4a">06:00</text>
+  <text x="520" y="388" font-family="monospace" font-size="9" fill="#4a7c4a">12:00</text>
+  <text x="640" y="388" font-family="monospace" font-size="9" fill="#4a7c4a">18:00</text>
+  <text x="720" y="388" font-family="monospace" font-size="9" fill="#4a7c4a">now</text>
+  <!-- Y axis labels -->
+  <text x="273" y="374" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">0</text>
+  <text x="273" y="334" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">50</text>
+  <text x="273" y="294" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">100</text>
+  <text x="273" y="254" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">150</text>
+
+  <!-- Security alerts panel -->
+  <rect x="764" y="180" width="480" height="220" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="780" y="205" font-family="monospace" font-size="12" fill="#e8f5e9">SECURITY EVENTS</text>
+  <text x="780" y="220" font-family="monospace" font-size="10" fill="#4a7c4a">Recent alerts from the grid</text>
+  <!-- Alert items -->
+  <rect x="780" y="235" width="448" height="28" rx="4" fill="#ef4444" fill-opacity="0.08"/>
+  <circle cx="792" cy="249" r="3" fill="#ef4444"/>
+  <text x="802" y="253" font-family="monospace" font-size="11" fill="#ef4444">CRITICAL  Failed decryption attempt — Node-07</text>
+
+  <rect x="780" y="270" width="448" height="28" rx="4" fill="#eab308" fill-opacity="0.08"/>
+  <circle cx="792" cy="284" r="3" fill="#eab308"/>
+  <text x="802" y="288" font-family="monospace" font-size="11" fill="#eab308">WARNING   Certificate expiring in 3 days — Node-03</text>
+
+  <rect x="780" y="305" width="448" height="28" rx="4" fill="#22c55e" fill-opacity="0.08"/>
+  <circle cx="792" cy="319" r="3" fill="#22c55e"/>
+  <text x="802" y="323" font-family="monospace" font-size="11" fill="#22c55e">INFO      Key rotation completed — All nodes</text>
+
+  <rect x="780" y="340" width="448" height="28" rx="4" fill="#3b82f6" fill-opacity="0.08"/>
+  <circle cx="792" cy="354" r="3" fill="#3b82f6"/>
+  <text x="802" y="358" font-family="monospace" font-size="11" fill="#3b82f6">INFO      New federation node joined — Node-12</text>
+
+  <rect x="780" y="375" width="448" height="1" fill="#1a2a1a"/>
+
+  <!-- Bottom row - two panels -->
+  <!-- Federation map -->
+  <rect x="244" y="420" width="500" height="270" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="260" y="445" font-family="monospace" font-size="12" fill="#e8f5e9">FEDERATION TOPOLOGY</text>
+  <!-- Mesh graph nodes -->
+  <circle cx="380" cy="540" r="40" fill="none" stroke="#22c55e" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="380" cy="540" r="3" fill="#22c55e"/>
+  <text x="380" y="565" font-family="monospace" font-size="9" fill="#22c55e" text-anchor="middle">NODE-01</text>
+
+  <circle cx="500" cy="500" r="40" fill="none" stroke="#22c55e" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="500" cy="500" r="3" fill="#22c55e"/>
+  <text x="500" y="525" font-family="monospace" font-size="9" fill="#22c55e" text-anchor="middle">NODE-02</text>
+
+  <circle cx="620" cy="540" r="40" fill="none" stroke="#22c55e" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="620" cy="540" r="3" fill="#22c55e"/>
+  <text x="620" y="565" font-family="monospace" font-size="9" fill="#22c55e" text-anchor="middle">NODE-03</text>
+
+  <circle cx="500" cy="600" r="40" fill="none" stroke="#22c55e" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="500" cy="600" r="3" fill="#22c55e"/>
+  <text x="500" y="625" font-family="monospace" font-size="9" fill="#22c55e" text-anchor="middle">NODE-04</text>
+
+  <!-- Connections -->
+  <line x1="417" y1="529" x2="463" y2="506" stroke="#22c55e" stroke-width="1" opacity="0.3"/>
+  <line x1="463" y1="534" x2="583" y2="524" stroke="#22c55e" stroke-width="1" opacity="0.3"/>
+  <line x1="463" y1="540" x2="500" y2="563" stroke="#22c55e" stroke-width="1" opacity="0.3"/>
+  <line x1="617" y1="570" x2="583" y2="598" stroke="#22c55e" stroke-width="1" opacity="0.3"/>
+  <line x1="380" y1="580" x2="500" y2="600" stroke="#22c55e" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Recent messages panel -->
+  <rect x="764" y="420" width="480" height="270" rx="6" fill="#0a120a" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="780" y="445" font-family="monospace" font-size="12" fill="#e8f5e9">RECENT MESSAGES</text>
+  <!-- Message items -->
+  <rect x="780" y="460" width="448" height="44" rx="4" fill="none"/>
+  <text x="780" y="478" font-family="monospace" font-size="11" fill="#22c55e">security-team</text>
+  <text x="780" y="494" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Key rotation scheduled for 03:00 UTC</text>
+  <text x="1204" y="478" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">2m ago</text>
+
+  <rect x="780" y="510" width="448" height="44" rx="4" fill="#0f1a0f"/>
+  <text x="780" y="528" font-family="monospace" font-size="11" fill="#22c55e">leadership</text>
+  <text x="780" y="544" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Federation agreement with Node-12 approved</text>
+  <text x="1204" y="528" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">15m ago</text>
+
+  <rect x="780" y="560" width="448" height="44" rx="4" fill="none"/>
+  <text x="780" y="578" font-family="monospace" font-size="11" fill="#22c55e">engineering</text>
+  <text x="780" y="594" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Audit: 12,847 messages processed today</text>
+  <text x="1204" y="578" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">32m ago</text>
+
+  <rect x="780" y="610" width="448" height="44" rx="4" fill="#0f1a0f"/>
+  <text x="780" y="628" font-family="monospace" font-size="11" fill="#22c55e">devops</text>
+  <text x="780" y="644" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Deploying v1.1 to staging environment</text>
+  <text x="1204" y="628" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">1h ago</text>
+
+  <!-- Bottom status bar -->
+  <rect x="0" y="690" width="1280" height="30" fill="#0a120a"/>
+  <line x1="0" y1="690" x2="1280" y2="690" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="24" y="708" font-family="monospace" font-size="10" fill="#4a7c4a">MESH v1.0.0 · Encrypted · PID: 12847 · Uptime: 14d 7h 32m</text>
+  <text x="640" y="708" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="middle">Green: encrypted · Yellow: warning · Red: critical</text>
+  <text x="1256" y="708" font-family="monospace" font-size="10" fill="#22c55e" text-anchor="end">⚡ SECURE</text>
+</svg>

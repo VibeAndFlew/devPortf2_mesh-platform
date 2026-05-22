@@ -1,6 +1,4 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
+# --- dependencies ---
 /node_modules
 /.pnp
 .pnp.*
@@ -10,32 +8,68 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
+# --- testing ---
 /coverage
 
-# next.js
+# --- next.js ---
 /.next/
 /out/
 
-# production
+# --- production ---
 /build
+/dist
 
-# misc
+# --- misc ---
 .DS_Store
 *.pem
+Thumbs.db
+*.swp
+*.swo
+*~
 
-# debug
+# --- debug ---
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+lerna-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# --- env files (can opt-in for committing if needed) ---
+.env
+.env.*
+!.env.example
+!.env.test
 
-# vercel
+# --- vercel ---
 .vercel
 
-# typescript
+# --- typescript ---
 *.tsbuildinfo
 next-env.d.ts
+
+# --- editor ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --- os ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# --- local data ---
+/data/
+/tmp/
+
+# --- logs ---
+logs/
+*.log
+
+# --- cache ---
+.cache/
+.turbo/

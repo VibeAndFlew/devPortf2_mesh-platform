@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 840" fill="none">
+  <rect width="480" height="840" fill="#050a05"/>
+  <!-- Phone frame -->
+  <rect x="20" y="20" width="440" height="800" rx="32" fill="#0a120a" stroke="#1a2a1a" stroke-width="2"/>
+  <rect x="180" y="36" width="120" height="4" rx="2" fill="#1a2a1a"/>
+  <!-- Status bar -->
+  <text x="48" y="72" font-family="monospace" font-size="11" fill="#22c55e">09:41</text>
+  <text x="440" y="72" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="end">⚡ ▂▄▆█</text>
+  <!-- Header -->
+  <rect x="20" y="86" width="440" height="56" fill="#0a120a"/>
+  <text x="48" y="122" font-family="monospace" font-size="16" fill="#e8f5e9" font-weight="bold">MESH</text>
+  <circle cx="420" cy="114" r="14" fill="#22c55e" fill-opacity="0.1"/>
+  <text x="420" y="119" font-family="monospace" font-size="12" fill="#22c55e" text-anchor="middle">F</text>
+  <line x1="20" y1="142" x2="460" y2="142" stroke="#1a2a1a" stroke-width="1"/>
+  <!-- Unread badge -->
+  <rect x="48" y="156" width="392" height="32" rx="16" fill="#22c55e" fill-opacity="0.1"/>
+  <circle cx="68" cy="172" r="4" fill="#22c55e"/>
+  <text x="80" y="177" font-family="monospace" font-size="11" fill="#22c55e">3 unread encrypted messages</text>
+  <!-- Conversation list -->
+  <rect x="48" y="200" width="392" height="64" rx="8" fill="none"/>
+  <circle cx="72" cy="232" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="238" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">AK</text>
+  <text x="104" y="224" font-family="monospace" font-size="12" fill="#e8f5e9">Alex Kovacs</text>
+  <text x="104" y="242" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Confirmed. Key updated.</text>
+  <text x="416" y="224" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">2m</text>
+  <circle cx="412" cy="248" r="8" fill="#22c55e"/>
+  <text x="412" y="252" font-family="monospace" font-size="8" fill="#050a05" text-anchor="middle" font-weight="bold">2</text>
+
+  <rect x="48" y="272" width="392" height="64" rx="8" fill="none"/>
+  <circle cx="72" cy="304" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="310" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">SM</text>
+  <text x="104" y="296" font-family="monospace" font-size="12" fill="#e8f5e9">Sarah Mitchell</text>
+  <text x="104" y="314" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Federation node deployed.</text>
+  <text x="416" y="296" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">15m</text>
+
+  <rect x="48" y="344" width="392" height="64" rx="8" fill="#0f1a0f"/>
+  <circle cx="72" cy="376" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="382" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">MT</text>
+  <text x="104" y="368" font-family="monospace" font-size="12" fill="#e8f5e9">Security Team</text>
+  <text x="104" y="386" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Incident report Q2 uploaded.</text>
+  <text x="416" y="368" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">1h</text>
+
+  <rect x="48" y="416" width="392" height="64" rx="8" fill="none"/>
+  <circle cx="72" cy="448" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="454" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">JH</text>
+  <text x="104" y="440" font-family="monospace" font-size="12" fill="#e8f5e9">Jamal Hassan</text>
+  <text x="104" y="458" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Audit log for June attached.</text>
+  <text x="416" y="440" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">3h</text>
+
+  <rect x="48" y="488" width="392" height="64" rx="8" fill="none"/>
+  <circle cx="72" cy="520" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="526" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">EN</text>
+  <text x="104" y="512" font-family="monospace" font-size="12" fill="#e8f5e9">Engineering</text>
+  <text x="104" y="530" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Schema migration complete.</text>
+  <text x="416" y="512" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">5h</text>
+
+  <rect x="48" y="560" width="392" height="64" rx="8" fill="none"/>
+  <circle cx="72" cy="592" r="20" fill="#0f1a0f" stroke="#22c55e" stroke-width="1"/>
+  <text x="72" y="598" font-family="monospace" font-size="11" fill="#22c55e" text-anchor="middle">LF</text>
+  <text x="104" y="584" font-family="monospace" font-size="12" fill="#e8f5e9">Leadership Feed</text>
+  <text x="104" y="602" font-family="monospace" font-size="10" fill="#4a7c4a">[ENCRYPTED] Q3 planning meeting tomorrow.</text>
+  <text x="416" y="584" font-family="monospace" font-size="9" fill="#4a7c4a" text-anchor="end">8h</text>
+
+  <!-- Bottom nav -->
+  <rect x="20" y="760" width="440" height="60" fill="#0a120a" rx="0"/>
+  <line x1="20" y1="760" x2="460" y2="760" stroke="#1a2a1a" stroke-width="1"/>
+  <text x="72" y="796" font-family="monospace" font-size="10" fill="#22c55e" text-anchor="middle">Messages</text>
+  <text x="172" y="796" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="middle">Channels</text>
+  <text x="280" y="796" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="middle">Security</text>
+  <text x="388" y="796" font-family="monospace" font-size="10" fill="#4a7c4a" text-anchor="middle">Settings</text>
+</svg>
